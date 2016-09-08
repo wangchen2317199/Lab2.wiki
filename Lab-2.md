@@ -14,6 +14,6 @@ Just store the details of the users into the LocalStorage, but the login don't v
 
 Three webpages used HTML, CSS, Javascript, angular. The login page can log into the Homepage and jump to the Register page, Register page will ask the name and password for registration, Home page have a google map and the weather display, the user can search two location and find the route between them and weathers on this two places.
 
-Screen shot:
+# Screen shot:
 
-https://github.com/wangchen2317199/Tutorial_1/tree/master/Screenshot
+https://github.com/wangchen2317199/Lab2/tree/master/Screenshots
